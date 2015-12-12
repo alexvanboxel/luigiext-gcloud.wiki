@@ -1,7 +1,7 @@
 # DataProc
 
 
-`
+```python
 class DataProcPigCopy(DataProcPigTask):
     day = luigi.DateParameter()
 
@@ -24,5 +24,4 @@ class DataProcPigCopy(DataProcPigTask):
             'month': self.day.strftime('%m'),
             'day': self.day.strftime('%d'),
         }
-
-`
+```
