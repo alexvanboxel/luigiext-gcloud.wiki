@@ -6,11 +6,11 @@ The configuration of the luigi-gcloud plugs in to the config mechanism of luigi.
 
 But luigi-gcloud does support multiple configurations into the single config file. It uses a certain format to define it's values:
 
-||Format||Description||
-|---|---|
-|api.project.<project>.<variable>=<value>|Core project variable, like project name, authentication method.|
-|<service>.configuration.<config>.<variable>|service|
-|var.configuration.<config>.<variable>|variable|
+Format | Description
+---|---
+api.project.<project>.<variable>=<value> | Core project variable, like project name, authentication method.
+<service>.configuration.<config>.<variable> | service
+var.configuration.<config>.<variable> | variable
 
 ```python
 if __name__ == "__main__":
