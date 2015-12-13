@@ -8,9 +8,9 @@ But luigi-gcloud does support multiple configurations into the single config fil
 
 Format | Description
 ---|---
-api.project.<project>.<variable>=<value> | Core project variable, like project name, authentication method.
-<service>.configuration.<config>.<variable> | service
-var.configuration.<config>.<variable> | variable
+api.project.&lt;project&gr;.&lt;variable&gr;=&lt;value&gr; | Core project variable, like project name, authentication method.
+&lt;service>.configuration.&lt;config&gr;.&lt;variable&gr; | service
+var.configuration.&lt;config&gr;.&lt;variable&gr; | variable
 
 ```python
 if __name__ == "__main__":
