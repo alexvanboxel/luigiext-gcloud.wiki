@@ -4,9 +4,13 @@
 
 ## Configuration
 
+Minimal configuration block, but isn't needed if the cluster is named cluster-1:
+
 ```
 dataproc.configuration.default.clusterName=cluster-1
 ```
+
+The available tuning parameters
 
 value | default | description
 ---|---|---
