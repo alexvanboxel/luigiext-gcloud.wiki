@@ -6,6 +6,7 @@ The configuration of the luigi-gcloud plugs in to the config mechanism of luigi.
 
 But luigi-gcloud does support multiple configurations into the single config file. It uses a certain format to define it's values. The format is explained in detail later on this page, but here you have an example and how to force your current Luigi workflow to use this configuration.
 
+```
 [gcloud]
 api.project.examples.auth.method=default
 api.project.examples.number=0000000000000
@@ -42,7 +43,7 @@ if __name__ == "__main__":
 ##Config Formatting
 
 ###Project
-api.project.&lt;project&gr;.&lt;variable&gr;=&lt;value&gt; 
+api.project.&lt;project&gt;.&lt;variable&gt;.&lt;value&gt; 
 
 ###Service
 &lt;service&gt;.configuration.&lt;config&gt;.&lt;variable&gt;
