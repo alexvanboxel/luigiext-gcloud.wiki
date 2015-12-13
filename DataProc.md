@@ -2,6 +2,24 @@
 
 ## Features
 
+### Query Files
+
+Defining the queries is done in the **query_file** method. If it's defined it will copy the local file to cloud storage so it's accessible to DataProc.
+
+```python
+def query_file(self):
+    return "examples/queries/pig_foreach_example.pig"
+```
+
+If the query files live already live on cloud storage you can override **query_uri**, so DataProc will pick it up.
+
+```python
+def query_uri(self):
+    return "gs://bucket/queries/script.pig"
+```
+
+**Note:*** Only use one or the other!
+
 ### Custom names
 
 All DataProc task support custom job naming. You can do this by overriding the **name** method. The base task will also substitute variables used in the name, just add or reuse the variables in the map returned in the **variables** method.
