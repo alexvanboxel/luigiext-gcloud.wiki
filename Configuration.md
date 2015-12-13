@@ -28,8 +28,8 @@ bigquery.configuration.cfgexamples.tempDataset=work_temp
 
 dataproc.configuration.cfgexamples.clusterName=cluster-1
 
-var.configuration.examples.bucket=bucket
-var.configuration.examples.foo=bar
+var.configuration.cfgexamples.bucket=bucket
+var.configuration.cfgexamples.foo=bar
 ```
 
 In the example you see all the patterns that are supported. At the top you'll find the project configuration, followed by the service specific configuration values. And at the bottom you'll find variables that you can use in the gcloud tasks.
@@ -50,10 +50,10 @@ if __name__ == "__main__":
 ##Config Formatting
 
 ###Project
-api.project.&lt;project&gt;.&lt;variable&gt;.&lt;value&gt; 
+api.project.**&lt;project&gt;**.**&lt;variable&gt;**.**&lt;value&gt;** 
 
 ###Service
-**&lt;service&gt;**.configuration.**&lt;config&gt**;**.&lt;variable&gt;**
+**&lt;service&gt;**.configuration.**&lt;config&gt;**.**&lt;variable&gt;**
 
 ```
 bigquery.configuration.cfgexample.tempDataset=work_temp
@@ -72,7 +72,7 @@ class CopyBigQueryToStorage(BigQueryTask):
 
 Variables are variables you can define that are accessible just by calling get_variable_value('name') on each task.
 
-var.configuration.&lt;config&gt;.&lt;variable&gt;
+var.configuration.**&lt;config&gt;**.**&lt;variable&gt;**
 
 Example:
 
