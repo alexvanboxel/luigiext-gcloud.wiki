@@ -55,5 +55,44 @@ api.project.&lt;project&gt;.&lt;variable&gt;.&lt;value&gt;
 ###Service
 &lt;service&gt;.configuration.&lt;config&gt;.&lt;variable&gt;
 
+```
+bigquery.configuration.cfgexample.tempDataset=work_temp
+```
+
+```python
+class CopyBigQueryToStorage(BigQueryTask):
+
+    def variables(self):
+        return {
+            'temp_dataset': self.get_config_value('tempDataset')
+        }
+```
+
 ###Variables
+
+Variables are variables you can define that are accessible just by calling get_variable_value('name') on each task.
+
 var.configuration.&lt;config&gt;.&lt;variable&gt;
+
+Example:
+
+```
+var.configuration.cfgexample.foo=bar
+```
+
+All the **luigi-gcloud** base tasks have the get_variable_value.
+
+```python
+class FlyingPigs(DataProcPigTask):
+
+    def variables(self):
+        return {
+            'var1': self.get_variable_value('foo')
+        }
+```
+
+In some rare cases you need access to these variables from outside your task. You can get the variables from the current loaded configuration using the internal get method. Make sure to use **var** as the service parameter: 
+
+```python
+get_default_client().get("var", "foo")
+```
