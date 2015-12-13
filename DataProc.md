@@ -2,6 +2,16 @@
 
 **WORK IN PROGRESS ONLY BASIC PIG SUPPORTED**
 
+## Configuration
+
+```
+dataproc.configuration.default.clusterName=cluster-1
+```
+
+value | default | description
+---|---|---
+clusterName | cluster-1 | the name of a running DataProc cluster that will be used to run the jobs on
+
 ## Features
 
 ### Query Files
