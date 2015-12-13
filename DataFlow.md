@@ -1,3 +1,26 @@
+## Configuration
+
+Minimal configuration block:
+
+```
+dataflow.configuration.default.basePath=./external/luigi-dataflow
+```
+
+The available configuration values:
+
+value | default | description
+---|---|---
+basePath | . | the base path where all dataflpw jars will be resolved against
+maxNumWorkers | 50 |
+autoscalingAlgorithm | BASIC |
+stagingLocation | --- | _defaults to project staging_
+zone | --- | _defaults to project zone_
+projectId | --- | _defaults to project id_
+
+## Features
+
+## Tasks
+
 ```python
 class MyDataFlowJavaTask(DataFlowJavaTask):
     day = luigi.DateParameter()
