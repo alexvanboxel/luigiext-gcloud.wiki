@@ -1,5 +1,5 @@
 ```python
-class CopyViaDataFlowToStorage(DataFlowJavaTask):
+class MyDataFlowJavaTask(DataFlowJavaTask):
     day = luigi.DateParameter()
 
     def output(self):
