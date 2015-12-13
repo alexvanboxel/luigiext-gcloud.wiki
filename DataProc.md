@@ -34,7 +34,7 @@ class DataProcPigCopy(DataProcPigTask):
 
     def variables(self):
         return {
-            # used in the script
+            # used in the pig script
             'in': self.day.strftime('gs://bucket/in/%Y/%m/%d'),
             'out': self.day.strftime('gs://bucket/out/%Y/%m/%d'),
             # used in the name customisation
