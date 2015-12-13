@@ -13,20 +13,20 @@ But luigi-gcloud does support multiple configurations into the single config fil
 
 ```
 [gcloud]
-api.project.examples.auth.method=default
-api.project.examples.number=0000000000000
-api.project.examples.id=my-project-name
-api.project.examples.staging=gs://bucket/staging/
+api.project.prjexamples.auth.method=default
+api.project.prjexamples.number=0000000000000
+api.project.prjexamples.id=my-project-name
+api.project.prjexamples.staging=gs://bucket/staging/
 
-dataflow.configuration.examples.runner=DataflowPipelineRunner
-dataflow.configuration.examples.zone=europe-west1-d
-dataflow.configuration.examples.basePath=./external/luigi-dataflow
-dataflow.configuration.examples.maxnumworkers=1
+dataflow.configuration.cfgexamples.runner=DataflowPipelineRunner
+dataflow.configuration.cfgexamples.zone=europe-west1-d
+dataflow.configuration.cfgexamples.basePath=./external/luigi-dataflow
+dataflow.configuration.cfgexamples.maxnumworkers=1
 dataflow.java.path=java
 
-bigquery.configuration.examples.tempDataset=work_temp
+bigquery.configuration.cfgexamples.tempDataset=work_temp
 
-dataproc.configuration.examples.clusterName=cluster-1
+dataproc.configuration.cfgexamples.clusterName=cluster-1
 
 var.configuration.examples.bucket=bucket
 var.configuration.examples.foo=bar
@@ -43,7 +43,7 @@ from luigi_gcloud.gcore import load_default_client
 
 if __name__ == "__main__":
     setup_interface_logging('examples/logging.ini')
-    load_default_client("examples", "examples")
+    load_default_client("prjexamples", "cfgexamples")
     luigi.run()
 ```
 
@@ -53,7 +53,7 @@ if __name__ == "__main__":
 api.project.&lt;project&gt;.&lt;variable&gt;.&lt;value&gt; 
 
 ###Service
-&lt;service&gt;.configuration.&lt;config&gt;.&lt;variable&gt;
+**&lt;service&gt;**.configuration.**&lt;config&gt**;**.&lt;variable&gt;**
 
 ```
 bigquery.configuration.cfgexample.tempDataset=work_temp
