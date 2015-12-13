@@ -17,9 +17,8 @@ api.project.prjexamples.auth.method=default
 api.project.prjexamples.number=0000000000000
 api.project.prjexamples.id=my-project-name
 api.project.prjexamples.staging=gs://bucket/staging/
+api.project.prjexamples.zone=europe-west1-d
 
-dataflow.configuration.cfgexamples.runner=DataflowPipelineRunner
-dataflow.configuration.cfgexamples.zone=europe-west1-d
 dataflow.configuration.cfgexamples.basePath=./external/luigi-dataflow
 dataflow.configuration.cfgexamples.maxnumworkers=1
 dataflow.java.path=java
