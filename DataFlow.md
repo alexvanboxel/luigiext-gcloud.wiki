@@ -1,0 +1,21 @@
+```python
+class CopyViaDataFlowToStorage(DataFlowJavaTask):
+    day = luigi.DateParameter()
+
+    def output(self):
+        return GCSFlagTarget(self.day.strftime('gs://bucket/out/%Y/%m/%d'))
+
+    def dataflow(self):
+        return "/pipeline/build/libs/pipeline-copy-1.0.jar"
+
+    def configuration(self):
+        return {
+            "maxNumWorkers": "3"
+        }
+
+    def variables(self):
+        return {
+            'in': self.day.strftime('gs://bucket/in/%Y/%m/%d'),
+            'out': self.day.strftime('gs://bucket/out/%Y/%m/%d'),
+        }
+```
