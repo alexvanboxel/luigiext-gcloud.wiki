@@ -1,5 +1,7 @@
 ### [[Home]]
 
+### [[Getting Started]]
+
 ### [[Configuration]]
 
 ### Services
