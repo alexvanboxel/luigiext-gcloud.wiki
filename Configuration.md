@@ -1,3 +1,8 @@
+#Configuration management
+
+The configuration of **luigi-gcloud** can look complex at first but with a minimum number of entries you will get started quickly. The system is designed to be used in a production environment where you will have another configuration on the **developers** machine, as have a **staging** pipeline followed by a **production** setup. It's also flexible enough to have different separate workflows with other default.
+
+## Config File
 The configuration of the luigi-gcloud plugs in to the config mechanism of luigi. Luigi reads all its config values out of one file:  
 
 ```
@@ -28,6 +33,8 @@ var.configuration.examples.foo=bar
 ```
 
 In the example you see all the patterns that are supported. At the top you'll find the project configuration, followed by the service specific configuration values. And at the bottom you'll find variables that you can use in the gcloud tasks.
+
+##Loading the correct config
 
 Having multiple configuration gives you need tell the workflow to load the correct one. You do this by calling load_default_client('project','config') before the run of luigi. If you don't do this the **default** configuration will be loaded. 
 
