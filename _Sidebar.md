@@ -9,6 +9,10 @@
 * [[DataFlow]]
 * [[DataProc]]
 
+### Targets
+* [[Storage]]
+* [[BigQuery]]
+
 ### [[Conventions]]
 
 ### [[Cookbook]]
