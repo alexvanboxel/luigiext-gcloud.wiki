@@ -13,6 +13,8 @@
 * [[Storage]]
 * [[BigQuery]]
 
+## [[Logging]]
+
 ### [[Conventions]]
 
 ### [[Cookbook]]
