@@ -18,7 +18,9 @@ clusterName | cluster-1 | the name of a running DataProc cluster that will be us
 
 ## Features
 
-### Query Files
+### Query/Job Files
+
+__Design decision to be made: Should we call everything job_file+job_query iso using query for query jobs and job for tasks with artifacts (eg. Spark)__ 
 
 Defining the queries is done in the **query_file** method. If it's defined it will copy the local file to cloud storage so it's accessible to DataProc.
 
