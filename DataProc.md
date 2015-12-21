@@ -78,3 +78,36 @@ class DataProcPigCopy(DataProcPigTask):
         }
 ```
 
+### Spark
+
+```python
+class DataProcPigCopy(DataProcPigTask):
+class DataProcSparkCopy(DataProcSparkTask):
+    day = luigi.DateParameter()
+
+    def output(self):
+        return GCSFlagTarget(self.day.strftime('gs://bucket/out/%Y/%m/%d'))
+
+    def job_file(self):
+        return "/luigi-spark/build/libs/luigi-spark-copy-1.0.jar"
+
+    def name(self):
+        return "spark-copy-${year}-${month}-${day}"
+
+    def main(self):
+        return "luigi.gcloud.spark.Copy"
+
+    def args(self):
+        return [
+            self.day.strftime('gs://bucket/in/%Y/%m/%d'),
+            self.day.strftime('gs://bucket/out/%Y/%m/%d')
+        ]
+
+    def variables(self):
+        return {
+            # used in the name customisation
+            'year': self.day.strftime('%Y'),
+            'month': self.day.strftime('%m'),
+            'day': self.day.strftime('%d'),
+        }
+```
