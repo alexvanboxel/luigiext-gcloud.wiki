@@ -1,6 +1,6 @@
 # Cloud DataProc
 
-**WORK IN PROGRESS ONLY BASIC PIG SUPPORTED**
+**WORK IN PROGRESS ONLY BASIC PIG/SPARK SUPPORTED**
 
 ## Configuration
 
@@ -53,6 +53,13 @@ If you don't overwrite the **name** method the job name will default to the clas
 
 ### Pig
 
+method | use | description
+---|---|---
+query_file | required (or use query_uri) | the local file location of the main jar the contains your Spark job
+query_uri | required (or use query_file) | the uri of the Spark job jar on Cloud storage
+name | optional | name of the job, will display in the Cloud Console
+variables | optional | query variables, passed to the pig script. They are also used for substitution in the name
+
 ```python
 class DataProcPigCopy(DataProcPigTask):
     day = luigi.DateParameter()
@@ -82,8 +89,8 @@ class DataProcPigCopy(DataProcPigTask):
 
 method | use | description
 ---|---|---
-job_file | required (or use job_uri) | return the local file location of the main jar the contains your Spark job
-job_uri | required (or use job_file) | return the uri of the Spark job jar on Cloud storage
+job_file | required (or use job_uri) | the local file location of the main jar the contains your Spark job
+job_uri | required (or use job_file) | the uri of the Spark job jar on Cloud storage
 name | optional | name of the job, will display in the Cloud Console
 main | required | main class of the Spark job
 args | optional | the arguments of the job
