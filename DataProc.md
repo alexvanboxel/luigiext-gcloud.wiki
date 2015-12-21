@@ -80,6 +80,16 @@ class DataProcPigCopy(DataProcPigTask):
 
 ### Spark
 
+method | use | description
+---|---|---
+job_file | required (or use job_uri) | return the local file location of the main jar the contains your Spark job
+job_uri | required (or use job_file) | return the uri of the Spark job jar on Cloud storage
+name | optional | name of the job, will display in the Cloud Console
+main | required | main class of the Spark job
+args | optional | the arguments of the job
+variables | optional | in the spark task it is only used for substituting variables in the name
+lib_uris | optional | array of uris of libraries used by the job 
+
 ```python
 class DataProcPigCopy(DataProcPigTask):
 class DataProcSparkCopy(DataProcSparkTask):
