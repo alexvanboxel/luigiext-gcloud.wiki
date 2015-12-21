@@ -13,7 +13,7 @@
 * [[Storage]]
 * [[BigQuery]]
 
-## [[Logging]]
+### [[Logging]]
 
 ### [[Conventions]]
 
