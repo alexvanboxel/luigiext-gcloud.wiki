@@ -100,7 +100,6 @@ variables | optional | in the spark task it is only used for substituting variab
 lib_uris | optional | array of uris of libraries used by the job 
 
 ```python
-class DataProcPigCopy(DataProcPigTask):
 class DataProcSparkCopy(DataProcSparkTask):
     day = luigi.DateParameter()
 
