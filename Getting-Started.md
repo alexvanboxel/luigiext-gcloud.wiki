@@ -87,3 +87,12 @@ cd external/luigi-spark
 
 With the external jobs build, Google services setup, luigi configured and the cluster running you're ready to start the examples:
 
+```
+python examples/example.py ExamplesAll
+```
+
+Don't forget to monitor your jobs via the Luigi visualiser:
+
+http://localhost:8082/static/visualiser/index.html#ExamplesAll()
+
+And follow the progress via Cloud Logging (Custom Logging)
