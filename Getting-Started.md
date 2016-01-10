@@ -34,7 +34,7 @@ Now you can access the luigid progress page at http://localhost:8082/
 
 ## Configuration
 
-Before we can really start with examples we need to tell luigi-gcloud where your service live. This is done in the standard luigi configuration file that lives in **/etc/luigi/client.cfg**. Add a **[gcloud]** block with the Google Cloud specific configuration. Here is an example using the __default acounth__ (it will use the credentials you are logged in with the gcloud command line).
+Before we can really start with examples we need to tell luigi-gcloud where your service live. This is done in the standard luigi configuration file that lives in **/etc/luigi/client.cfg**. Add a **[gcloud]** block with the Google Cloud specific configuration. Here is an example using the __default acounth__ (it will use the credentials you are logged in with the gcloud command line, check with **gcloud config list**).
 
 Change the values to point to **your** services.
 
@@ -70,6 +70,8 @@ api.project.examples.auth.secret.file=/Users/alexvanboxel/flow/testsecret.json
 api.project.examples.auth.credentials.file=/Users/alexvanboxel/flow/credentials.json
 ```
 
+For more detailed information on configuration, read the [[Configuration]] section.
+
 # Examples
 
 ## Building the jobs
@@ -82,3 +84,6 @@ cd external/luigi-dataflow
 cd external/luigi-spark
 ./gradlew build
 ```
+
+With the external jobs build, Google services setup, luigi configured and the cluster running you're ready to start the examples:
+
