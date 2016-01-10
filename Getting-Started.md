@@ -24,12 +24,19 @@ source .env/bin/activate
 python setup.py install
 ```
 
+Once the software is installed you should start the luigi deamon
+
+```
+sudo .env/bin/luigid --background
+```
+
+Now you can access the luigid progress page at http://localhost:8082/
+
 ## Configuration
 
+Before we can really start with examples we need to tell luigi-gcloud where your service live. This is done in the standard luigi configuration file that lives in **/etc/luigi/client.cfg**. Add a **[gcloud]** block with the Google Cloud specific configuration. Here is an example using the __default acounth__ (it will use the credentials you are logged in with the gcloud command line).
 
-Example of config (default account):
-
- $ cat /etc/luigi/client.cfg
+Change the values to point to **your** services.
 
 ```
 [gcloud]
@@ -49,28 +56,18 @@ var.configuration.examples.bucket=my-bucket
 dataflow.java.path=java
 ```
 
-Example of config (local auth with secret):
-
- $ cat /etc/luigi/client.cfg
+if your running on Google Compute you can use the service account, by changing:
 
 ```
-[gcloud]
+api.project.examples.auth.method=service
+```
+
+or if you're using a secret/credential pair, by changing:
+
+```
 api.project.examples.auth.method=secret
 api.project.examples.auth.secret.file=/Users/alexvanboxel/flow/testsecret.json
 api.project.examples.auth.credentials.file=/Users/alexvanboxel/flow/credentials.json
-api.project.examples.number=0000000000000
-api.project.examples.id=my-project-name
-```
-
-Example of config (in cloud service account):
-
- $ cat /etc/luigi/client.cfg
-
-```
-[gcloud]
-api.project.examples.auth.method=service
-api.project.examples.number=0000000000000
-api.project.examples.id=my-project-name
 ```
 
 # Examples
