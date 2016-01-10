@@ -61,3 +61,17 @@ api.project.examples.auth.method=service
 api.project.examples.number=0000000000000
 api.project.examples.id=my-project-name
 ```
+
+# Examples
+
+## Building the jobs
+
+The examples includes jobs written in Scala and Java. If you want to run the complete example workflow you will need to build them. They use gradle to build them, so you only need Java installed on your machine.
+
+```
+cd external/luigi-dataflow
+./gradlew build
+cd external/luigi-spark
+./gradlew build
+```
+
