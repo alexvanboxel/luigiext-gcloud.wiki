@@ -2,7 +2,9 @@
 
 Congratulation - your wrote a bunch of Cloud DataFlows, Spark jobs or had your arsenal of Pig and Hive script migrated to the Google Cloud Platform. Now it’s time to bring them in production. Have you thought about reliability, data availability, retries after failure?
 
-Workflow management should not be an afterthought, it should be part of your development process. But don't start writing a lot of code, rely on a workflow manager. Luigi (<https://github.com/spotify/luigi>) is a workflow manager where you describe your workflow as a Directed Acyclic Graph. What makes Luigi unique is that it doesn't use some DSL or XML to describe it, but Python code. Write a class to describe the task at hand, and all it's dependencies. Luigi will do the rest in making sure your task will run.
+Workflow management should not be an afterthought, it should be part of your development process. But don't start writing a lot of code, rely on a workflow manager. 
+
+Luigi (<https://github.com/spotify/luigi>) is a workflow manager where you describe your workflow as a Directed Acyclic Graph. What makes Luigi unique is that it doesn't use some DSL or XML to describe it, but Python code. Write a class to describe the task at hand, and all it's dependencies. Luigi will do the rest in making sure your task will run.
 
 ![Luigi-GCloud Examples DAG](https://storage.googleapis.com/iotope-assert/luigi-gcloud-wiki/dag.png)
 
