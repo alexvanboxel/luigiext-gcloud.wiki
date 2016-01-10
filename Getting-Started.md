@@ -2,18 +2,29 @@
 
 ## Requirements
 
-* Python 2.7
-* Java 1.8 (for the DataFlow example)
-* Storage bucket
-* BigQuery dataset (examples)
+You need the following software installed on your machine:
 
+* Python 2.7
+* Java 1.8 (for the DataFlow/DataProc example)
+
+You also need the following Google Cloud services for the examples: 
+
+* Storage bucket
+* BigQuery dataset named **examples**
+* DataProc cluster named **cluster-1**
+
+## Getting the code
+
+Just checkout luigext-gcloud.git from Github in enough to get you started. Running the setup script will also download luigi. A good practice is to use virtual-environment to manage your dependencies and separate your workflows from the rest of your Python code. 
 
 ```
-github 
+git clone https://github.com/alexvanboxel/luigiext-gcloud.git
 virtualenv .env
 source .env/bin/activate
 python setup.py install
 ```
+
+## Configuration
 
 
 Example of config (default account):
@@ -74,4 +85,3 @@ cd external/luigi-dataflow
 cd external/luigi-spark
 ./gradlew build
 ```
-
