@@ -6,10 +6,13 @@ Congratulation - your wrote a bunch of Cloud DataFlows, Spark jobs or have a bun
 
 ![Luigi-GCloud Examples DAG](https://storage.googleapis.com/iotope-assert/luigi-gcloud-wiki/dag.png)
 
-## Features
+## Unique Features
+
+### Google Cloud Platform services
 
 
 
+### Cloud Logging integration
 
 ![Logging to Cloud Logging](https://storage.googleapis.com/iotope-assert/luigi-gcloud-wiki/logging.png)
 What is luigi-gcloud, what is luigi and explain workflows and how they fit in.
