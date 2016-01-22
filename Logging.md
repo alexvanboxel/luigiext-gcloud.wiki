@@ -61,7 +61,7 @@ args=()
 format=%(levelname)-8s %(name)-18s : %(message)s
 ```
 
-Feed it to luigi before starting the workflow
+Feed it to luigi before starting the workflow. Important: setup you're logging interface **AFTER** you authorised by loading the default client!
 
 ```Python
 from luigi.interface import setup_interface_logging
