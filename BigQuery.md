@@ -23,6 +23,17 @@ destinationFormat | NEWLINE_DELIMITED_JSON |
 
 ## Tasks
 
+### BigQueryLoadTaks
+
+method | use | description
+---|---|---
+name | optional | name of the job, not used
+configuration | optional | overwrite default or globally defined job parameters
+variables | optional | substitution in the name
+source | required | the source on Google Cloud Storage
+table | required (or use destination) | the query output table
+output | optional | if present (as GCS file) it will write an empty file as a marker to prevent re-execution
+
 ```python
 class MyBigQueryLoadTask(BigQueryLoadTask):
     day = luigi.DateParameter()
@@ -53,6 +64,20 @@ class MyBigQueryLoadTask(BigQueryLoadTask):
         }
 ```
 
+### BigQueryTask
+
+This task handles BigQuery execution and will save the output to another table or Google Cloud Storage. It will also handle large output, where the service can't save the output directly to storage. With large output it will create an intermediate table. 
+
+method | use | description
+---|---|---
+query_file | required (or use query) | the local file location of query
+query | required (or use query_file) | the query as a string
+name | optional | name of the job, not used
+configuration | optional | overwrite default or globally defined job parameters
+variables | optional | query variables, passed to the BigQuery script. They are also used for substitution in the name
+destination | required (or use table) | the query output destination on Google Cloud Storage
+table | required (or use destination) | the query output table
+output | optional | if present (as GCS file) it will write an empty file as a marker to prevent re-execution
 
 ```python
 class MyBigQueryTask(BigQueryTask):
