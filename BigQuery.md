@@ -27,6 +27,11 @@ destinationFormat | NEWLINE_DELIMITED_JSON |
 * Check existence of tables or execute a query for existence of data in a dataset
 * Can write marker files to prevent re-execution
 
+## Missing
+
+* Pure Extract Task
+* Create View Task
+
 ## Tasks
 
 ### BigQueryLoadTaks
