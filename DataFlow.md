@@ -12,7 +12,7 @@ The available configuration values:
 
 value | default | description
 ---|---|---
-basePath | . | the base path where all dataflpw jars will be resolved against
+basePath | . | the base path where all dataflow jars will be resolved against
 maxNumWorkers | 50 |
 autoscalingAlgorithm | BASIC |
 stagingLocation | --- | _defaults to project staging_
