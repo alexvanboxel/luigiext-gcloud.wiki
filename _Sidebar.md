@@ -10,8 +10,8 @@
 * [[DataProc]]
 
 ### Targets
-* [[Storage]]
-* [[BigQuery]]
+* [[GCSTarget]]
+* [[BigQueryTarget]]
 
 ### [[Logging]]
 
