@@ -25,6 +25,8 @@ destinationFormat | NEWLINE_DELIMITED_JSON |
 
 ### BigQueryLoadTaks
 
+this task will load data from Cloud Storage into BigQuery.
+
 method | use | description
 ---|---|---
 name | optional | name of the job, not used
