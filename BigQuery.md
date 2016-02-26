@@ -21,6 +21,12 @@ destinationFormat | NEWLINE_DELIMITED_JSON |
 
 ## Features
 
+* Load data from Cloud Storage into BigQuery
+* Execute BigQuery queries and outputs them to another table or **storage**
+* Can substitute **parameters** in a query
+* Check existence of tables or execute a query for existence of data in a dataset
+* Can write marker files to prevent re-execution
+
 ## Tasks
 
 ### BigQueryLoadTaks
